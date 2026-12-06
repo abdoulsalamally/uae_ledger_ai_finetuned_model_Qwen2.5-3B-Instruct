@@ -1,0 +1,20 @@
+{
+  "tag": "finetuned-3b-modal",
+  "model": "ledger",
+  "summary": {
+    "n": 300,
+    "json_valid_%": 100.0,
+    "rule_valid_%": 100.0,
+    "balanced_%": 100.0,
+    "account_acc_%": 94.0,
+    "vat_acc_%": 96.3,
+    "review_flag_acc_%": 99.3,
+    "exact_match_%": 94.0,
+    "auto_post_rate_%": 97.7,
+    "auto_post_precision_%": 94.5,
+    "unseen_vendor_exact_%": 78.7,
+    "p50_latency_s": 2.735,
+    "p95_latency_s": 3.089,
+    "cost_per_1k_txn_usd": 0.0
+  }
+}

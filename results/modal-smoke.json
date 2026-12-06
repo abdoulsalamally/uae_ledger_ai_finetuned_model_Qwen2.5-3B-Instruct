@@ -1,0 +1,20 @@
+{
+  "tag": "modal-smoke",
+  "model": "ledger",
+  "summary": {
+    "n": 5,
+    "json_valid_%": 100.0,
+    "rule_valid_%": 100.0,
+    "balanced_%": 100.0,
+    "account_acc_%": 80.0,
+    "vat_acc_%": 100.0,
+    "review_flag_acc_%": 100.0,
+    "exact_match_%": 80.0,
+    "auto_post_rate_%": 100.0,
+    "auto_post_precision_%": 80.0,
+    "unseen_vendor_exact_%": 66.7,
+    "p50_latency_s": 137.113,
+    "p95_latency_s": 137.117,
+    "cost_per_1k_txn_usd": 0.0
+  }
+}
