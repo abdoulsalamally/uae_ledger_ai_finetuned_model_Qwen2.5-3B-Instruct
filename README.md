@@ -75,3 +75,8 @@ For the "Base 3B" row, serve the un-tuned base model the same way (change `MODEL
 
 ## Next
 Corrections → DPO, invoice OCR, VAT return draft, multi-tenant with per-client LoRA adapters.
+
+
+## License and usage
+
+No open-source license is currently included in this repository. The repository is publicly visible for technical review and portfolio evaluation; that visibility does not grant permission to copy, modify, redistribute, sublicense, or commercially use the project. The source remains subject to applicable default copyright rules unless a license or separate written permission says otherwise. Third-party models, libraries, datasets, and other components remain subject to their own licenses and terms.
