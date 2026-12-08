@@ -79,4 +79,8 @@ Corrections → DPO, invoice OCR, VAT return draft, multi-tenant with per-client
 
 ## License and usage
 
-No open-source license is currently included in this repository. The repository is publicly visible for technical review and portfolio evaluation; that visibility does not grant permission to copy, modify, redistribute, sublicense, or commercially use the project. The source remains subject to applicable default copyright rules unless a license or separate written permission says otherwise. Third-party models, libraries, datasets, and other components remain subject to their own licenses and terms.
+The original source code, training and evaluation scripts, project-authored documentation, and project-authored materials in this repository are released under the [MIT License](LICENSE), Copyright (c) 2026 abdoulsalamally.
+
+**Important — Qwen model terms are separate.** This project is based on `Qwen/Qwen2.5-3B-Instruct`, which is governed by Alibaba Cloud's [Qwen Research License Agreement](https://huggingface.co/Qwen/Qwen2.5-3B-Instruct/blob/main/LICENSE), not the MIT License. That agreement grants rights for non-commercial purposes only and requires a separate license from Alibaba Cloud for commercial use. Any Qwen model materials or fine-tuned model weights derived from them remain subject to the Qwen Research License and its conditions; this repository's MIT license does not relicense those materials. Review the upstream terms before using, publishing, or distributing model weights. The Qwen agreement also requires relevant documentation for a model fine-tuned using Qwen to display “Improved using Qwen.”
+
+Third-party libraries, datasets, model assets, and other components remain subject to their own licenses and terms.
